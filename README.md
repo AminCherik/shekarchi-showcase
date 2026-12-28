@@ -29,6 +29,8 @@ illustrative samples.
   better rewards
 - **Camp, cards and club** — progression layers that give hunters a home
   base and long-term goals
+- **Bilingual** — Persian and English throughout bot and Mini App,
+  with a guided first-hunts tutorial for new players
 - **Premium emoji identity** — every species, item and tier has its own
   emoji, with automatic fallback so messages never break
 
@@ -58,9 +60,9 @@ illustrative samples.
 
 ## Status
 
-Live and actively developed, currently at version **2.0.1** — a major
-expansion that added camp, cards, club, industry and treasury systems
-on top of the original hunting core.
+Live and actively developed, currently at version **2.1.0** — fully bilingual
+(Persian/English, auto-detected from Telegram with a manual switch),
+on top of the camp, cards, club, industry and treasury expansion.
 
 ## درباره شکارچی
 
